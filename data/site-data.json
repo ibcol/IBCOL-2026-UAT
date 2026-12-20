@@ -1,0 +1,81 @@
+{
+  "_comment": "Shared source of truth for the IBCOL, IDSOL and IQCOL 2026 sites. Identical copy in each repo (data/site-data.json). A truly single hosted file would need a shared host (e.g. cdn.kb.institute) that all three sites fetch; until OWNER provides that, update all copies together. Values marked TODO_OWNER must be supplied by KBI; do not guess them.",
+  "source": "Agreed with KBI, 2026-12-17 (fix brief); kb.institute/about/history for olympiad/ETO entries",
+  "impact_per_year_approximate_across_kbi_and_affiliates": {
+    "participants": 4000,
+    "tech_projects": 700,
+    "outreach": 10000,
+    "countries_and_territories": 50
+  },
+  "reach_wording_interim": "about 4,000 participants from 50 countries and territories each year",
+  "TODO_OWNER_reach_wording_final": null,
+  "TODO_OWNER_competing_countries_wording": null,
+  "olympiads": {
+    "IBCOL": {
+      "name": "International Blockchain Olympiad",
+      "founded": 2017,
+      "first_event": 2018
+    },
+    "IDSOL": {
+      "name": "International Data Science Olympiad",
+      "since": 2020,
+      "note": "TODO_OWNER: confirm start year (KBI memory records Secretary-General of IDSOL from 2019)"
+    },
+    "IQCOL": {
+      "name": "International Quantum Computing Olympiad",
+      "first_edition": 2026,
+      "note": "TODO_OWNER: competition.html says 'International Quantum Science Olympiad'; all other pages say Quantum Computing. Confirm full name."
+    }
+  },
+  "eto": {
+    "name_as_on_sites": "Emerging Technologies Olympiads",
+    "TODO_OWNER_eto_full_name_confirmation": null,
+    "2026": {
+      "east": {
+        "dates": "10-11 Oct 2026",
+        "city": "Hong Kong",
+        "venue": "Canadian International School of Hong Kong"
+      },
+      "west": {
+        "dates": "Oct 2026",
+        "city": "Amsterdam",
+        "TODO_OWNER_exact_dates": null,
+        "note": "Site timelines currently state 8-9 Oct 2026 for Western ETO; brief marks West dates OWNER. Confirm."
+      }
+    },
+    "2027_planned": {
+      "west": {
+        "dates": "16-17 Oct 2027",
+        "cities": [
+          "Oxford",
+          "London"
+        ],
+        "note": "TODO_OWNER: conflicts with KBI memory (ERTW Oxford 8-16 Oct 2027, ETO West finals 9-10 Oct). Confirm."
+      },
+      "east": {
+        "dates": "28-29 Oct 2027",
+        "cities": [
+          "Hong Kong",
+          "Shenzhen"
+        ]
+      }
+    }
+  },
+  "legal_operator_as_stated_in_brief": "Königsberger Brückeninstitut MTÜ (non-profit, Tallinn)",
+  "TODO_OWNER_legal_operator_and_footer": "Brief says Tallinn; registered address on file is Ehituse tn 1, Tapa, Lääne-Viru maakond. Confirm legal entities, footer pattern and copyright years before changing footers.",
+  "registration": {
+    "2026_status": "closed",
+    "TODO_OWNER_final_state": "close / point to 2027 / waitlist or contact link"
+  },
+  "TODO_OWNER_partner_and_sponsor_names_and_roles": null,
+  "TODO_OWNER_award_winning_teams_2026_placement": null,
+  "TODO_OWNER_skillsprint_description_and_link": null,
+  "TODO_OWNER_testimonials": {
+    "sophia_liu_grammar_approval": null,
+    "zhanel_surname_spelling_tagayev_or_tagayeva": null,
+    "dion_kamst_institution": null,
+    "isabel_yan_title_form": null,
+    "nikkia_lo_photo_2026_replacement": "kbi-profile-nikkia-lo-2026.jpg does not exist on CDN (checked 2026-12-17); 2025 file kept",
+    "consent_to_reuse_words_and_photo_on_linkedin": "Record consent per person (process, not code); store record with this data file once obtained."
+  }
+}
